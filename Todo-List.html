@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/todolist.css">
+    <title>Todo List</title>
+</head>
+<body>
+    <header>To-Do List / Notes</header>
+    <div class="todo-input-grid">
+        <input  class="js-input name-input" on keydown="handleKeyDown(event)" type="text" placeholder="Todo name">
+        <input class="js-due-date due-date-input" type="date">
+        <button class="add-todo js-add-todo"
+        >Add</button>
+    </div>
+    <div class="top-result">
+        <div>Name/Description</div>
+        <div>Deadline</div>
+        <div>Update</div>
+    </div>
+    <div class="js-result todo-grid"></div>
+
+    <div class="top-result">Completed tasks</div>
+    <div class="js-completed-task"></div>
+    <script src="js/todolist.js">
+    </script>
+</body>
+</html>
+ <!--
+
+ -->
